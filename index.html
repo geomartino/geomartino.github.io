@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>geomartino — projets</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=DM+Sans:wght@300;400;500&display=swap');
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg:        #0f1117;
+    --bg2:       #181c25;
+    --border:    rgba(255,255,255,0.08);
+    --border2:   rgba(255,255,255,0.14);
+    --text:      #e8e6df;
+    --text2:     #9b9890;
+    --text3:     #6b6860;
+    --accent1:   #4ecca3;
+    --accent2:   #a78bfa;
+    --accent3:   #f6a623;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    min-height: 100vh;
+    padding: 64px 24px 80px;
+  }
+
+  header { max-width: 780px; margin: 0 auto 56px; }
+
+  header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 5vw, 48px);
+    font-weight: 400;
+    letter-spacing: -0.5px;
+    line-height: 1.15;
+    margin-bottom: 12px;
+  }
+
+  header h1 span { color: var(--accent1); }
+
+  header p {
+    font-size: 14px;
+    color: var(--text3);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .grid {
+    max-width: 780px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+  }
+
+  .card {
+    display: block;
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 26px 22px;
+    text-decoration: none;
+    color: var(--text);
+    transition: border-color .2s, transform .2s;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 3px;
+    height: 100%;
+    background: var(--accent-color, var(--accent1));
+    opacity: 0.7;
+  }
+
+  .card:hover { border-color: var(--border2); transform: translateY(-2px); }
+
+  .card .icon { font-size: 26px; margin-bottom: 14px; display: block; }
+  .card .name { font-family: 'Playfair Display', serif; font-size: 19px; font-weight: 600; margin-bottom: 6px; }
+  .card .meta { font-size: 12.5px; color: var(--text2); line-height: 1.5; }
+
+  footer {
+    max-width: 780px;
+    margin: 56px auto 0;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--text3);
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Projets de <span>geomartino</span></h1>
+  <p>Hub central · GitHub Pages</p>
+</header>
+
+<div class="grid">
+
+  <a class="card" href="trip-planner/" style="--accent-color: var(--accent1)">
+    <span class="icon">🗺️</span>
+    <div class="name">Trip Planner</div>
+    <div class="meta">Itinéraires de voyage — Vietnam, Pérou, France 2029</div>
+  </a>
+
+  <a class="card" href="trip-radar/" style="--accent-color: var(--accent2)">
+    <span class="icon">📡</span>
+    <div class="name">Trip Radar</div>
+    <div class="meta">— à compléter —</div>
+  </a>
+
+  <a class="card" href="trip-countdown/" style="--accent-color: var(--accent3)">
+    <span class="icon">⏳</span>
+    <div class="name">Trip Countdown</div>
+    <div class="meta">— à compléter —</div>
+  </a>
+
+</div>
+
+<footer>
+  geomartino.github.io · Hub de projets
+</footer>
+
+</body>
+</html>
